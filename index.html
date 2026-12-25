@@ -77,6 +77,9 @@ button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
 .posts a:hover{color:var(--search)}
 .posts p{margin:.35rem 0 0;max-width:42rem}
 .recs{margin-top:2.25rem}
+.recs+.recs{margin-top:3rem}
+.recs h3 a{color:var(--ink);text-decoration-color:var(--line)}
+.recs h3 a:hover{color:var(--search)}
 .recs ul{list-style:none;margin:1rem 0 0;padding:0}
 .recs li{border-top:1px solid var(--line);padding:1.1rem 0}
 .recs h3{font-size:1.2rem;line-height:1.35;font-weight:600;margin:0}
@@ -214,7 +217,7 @@ footer{border-top:1px solid var(--line);padding:1.25rem 0 2rem;color:var(--mute)
 <!-- ============ BLOG ============ -->
 <div id="v-blog" hidden><h1 class="page">Blog</h1><ul class="posts" id="posts"></ul></div>
 
-<!-- ============ RECOMMENDED: to add a book, copy one <li> ============ -->
+<!-- ============ RECOMMENDED: to add a book or talk, copy one <li> ============ -->
 <div id="v-recommended" hidden>
   <h1 class="page">Recommended</h1>
   <section class="recs"><h2>Books</h2><ul>
@@ -223,9 +226,10 @@ footer{border-top:1px solid var(--line);padding:1.25rem 0 2rem;color:var(--mute)
     <li><h3>Jean-Christophe <span lang="zh">约翰·克里斯朵夫</span></h3><p>Romain Rolland</p></li>
     <li><h3>The Moon and Sixpence <span lang="zh">月亮与六便士</span></h3><p>W. Somerset Maugham</p></li>
   </ul></section>
-  <!-- Talks: remove "hidden" once there is at least one entry.
-       Entry: <li><h3><a href="URL" target="_blank" rel="noopener">Title</a></h3><p>Speaker, year</p></li> -->
-  <section class="recs" hidden><h2>Talks</h2><ul></ul></section>
+  <section class="recs"><h2>Talks</h2><ul>
+    <li><h3><a href="https://www.youtube.com/watch?v=GNhlNSLQAFE" target="_blank" rel="noopener">Take the World from Another Point of View</a></h3><p>Richard Feynman</p></li>
+    <li><h3><a href="https://www.youtube.com/watch?v=6d3hZ8jnqXg" target="_blank" rel="noopener">Stony Brook Masters Series: C. N. Yang</a></h3><p>Chen Ning Yang (<span lang="zh">杨振宁</span>), interviewed by Bill Zimmerman</p></li>
+  </ul></section>
 </div>
 
 <div id="v-post" hidden><a class="ui" href="#blog">All posts</a><article id="article"></article></div>
